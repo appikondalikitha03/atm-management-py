@@ -1,0 +1,11 @@
+age=20
+citizen='true'
+if age>=18:
+    if citizen=='true':
+     print("eligible to vote")
+else:
+    print("not eligible for vote")
+
+output:
+
+eligible to vote
